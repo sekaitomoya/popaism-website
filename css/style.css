@@ -920,8 +920,10 @@ button { font-family: inherit; cursor: pointer; }
 .team-section { background: var(--white); }
 .team-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 24px;
+  max-width: 760px;
+  margin: 0 auto;
 }
 .team-card {
   display: flex;
